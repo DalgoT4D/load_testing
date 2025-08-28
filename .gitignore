@@ -1,0 +1,27 @@
+# Environment variables with sensitive data
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Load test reports
+*.html
+*.csv
+dashboard_load_test_*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
